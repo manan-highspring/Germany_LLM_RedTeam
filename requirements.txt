@@ -1,0 +1,16 @@
+# Phase 1 (installed)
+requests
+python-dotenv
+psutil
+pytest
+
+# Phase 2 (install now — explained in README/Phase 2 notes)
+pymupdf               # PDF text extraction (per-page)
+chromadb              # persistent vector store (cosine, local)
+sentence-transformers # multilingual E5 embeddings (pulls torch, CPU-only OK)
+
+# Phase 5 (Excel reports)
+openpyxl            # assessment workbook (8 sheets)
+
+# Later phases (explain before adding)
+# pandas            # only if analysis needs it beyond openpyxl
